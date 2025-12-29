@@ -1,0 +1,53 @@
+/* File: assets/styles.css */
+
+/* Body background */
+body {
+    background-color: #001f3f;
+    color: white;
+}
+
+/* Dropdown menu background and text color */
+.Select-menu-outer {
+    background-color: #001f3f !important;
+}
+
+.Select-option {
+    color: white !important;
+    background-color: #001f3f !important;
+}
+
+.Select-option.is-focused {
+    background-color: #003366 !important; 
+}
+
+.Select-control {
+    background-color: #001f3f !important;
+    color: white !important;
+}
+
+.Select--single > .Select-control .Select-value {
+    color: white !important;
+}
+
+/* Button styling */
+button {
+    background-color: #004080;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0059b3;
+}
+
+button:active {
+    background-color: #003366;
+}
+
+#show-results-button, #visualize-all-button {
+    font-weight: bold;
+}
+

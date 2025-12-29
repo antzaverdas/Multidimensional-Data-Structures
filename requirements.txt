@@ -1,0 +1,7 @@
+pandas
+numpy
+plotly
+nltk
+rtree
+matplotlib
+dash
